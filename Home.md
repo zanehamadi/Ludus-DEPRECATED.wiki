@@ -5,3 +5,5 @@ Welcome to the Ludus wiki!
 [Feature List](./feature-list)
 
 [User Stories](./user-stories)
+
+[Wire Frames](./wire-frames)
