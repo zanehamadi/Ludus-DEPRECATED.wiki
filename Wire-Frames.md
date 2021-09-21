@@ -6,7 +6,7 @@
 
 ![SIGN UP](https://i.imgur.com/ng2zMRP.png)
 
-# Sign in Modal
+# Log in Modal
 
 ![SIGN IN](https://i.imgur.com/DUXWkfC.png)
 
