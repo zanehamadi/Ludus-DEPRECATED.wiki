@@ -1,3 +1,3 @@
 # Splash Page
 
-!(https://i.imgur.com/J8sdrbB.png)[TEST]
+![https://i.imgur.com/J8sdrbB.png]
