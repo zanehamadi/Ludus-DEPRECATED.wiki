@@ -1,5 +1,7 @@
 Welcome to the Ludus wiki!
 
+Ludus is a website that utilizes Steam's API to aid users to filter and find game that they are interested in.
+
 [Database Schema](./database-schema)
 
 [Feature List](./feature-list)
