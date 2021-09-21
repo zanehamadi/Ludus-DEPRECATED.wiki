@@ -1,9 +1,5 @@
 # User Stories
 
-## 404 Stories
-- As a user, I want to land on a proper 404 page if I inputted the wrong URL
-
-
 ## Search
 
 - As an unauthenticated user, I want to be able to start a questionnaire that will filter out games as I go
@@ -22,5 +18,8 @@
 - As an authenticated and authorized user, I want to be able to view my rated games under my "Ratings" tab on my profile
 - As an authenticated and authorized user, I want to be able to delete a rating on a game located under my "Ratings" tab
 - As an authenticated and authorized user, I want to be able to update a rating on a game located under my 'Ratings' tab
+
+## 404 Stories
+- As a user, I want to land on a proper 404 page if I inputted the wrong URL
 
  
