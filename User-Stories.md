@@ -19,7 +19,7 @@
 - As an authenticated and authorized user, I want to be able to delete a rating on a game located under my "Ratings" tab
 - As an authenticated and authorized user, I want to be able to update a rating on a game located under my 'Ratings' tab
 
-## 404 Stories
+## 404 Page
 - As a user, I want to land on a proper 404 page if I inputted the wrong URL
 
  
